@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="196" viewBox="0 0 1200 196" role="img" aria-label="Ahmed Ibrahim Mossa — Full-Stack Web Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B12" />
+      <stop offset="50%" stop-color="#0E1626" />
+      <stop offset="100%" stop-color="#152238" />
+    </linearGradient>
+
+    <linearGradient id="topBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C6A75E">
+        <animate attributeName="stop-color" values="#C6A75E;#38BDF8;#10B981;#C6A75E" dur="9s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#38BDF8">
+        <animate attributeName="stop-color" values="#38BDF8;#10B981;#C6A75E;#38BDF8" dur="9s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#10B981">
+        <animate attributeName="stop-color" values="#10B981;#C6A75E;#38BDF8;#10B981" dur="9s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0E1626" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect width="1200" height="196" rx="15" fill="url(#bgGrad)" />
+  <rect x="1.5" y="1.5" width="1197" height="193" rx="13.5" fill="none" stroke="#24344E" stroke-width="1.4" />
+
+  
+  <ellipse cx="1015" cy="98" rx="185" ry="85" fill="url(#ambientGlow)" />
+
+  
+  <rect x="48" y="30" width="176" height="3.5" rx="1.75" fill="url(#topBeam)">
+    <animate attributeName="width" values="150;196;150" dur="6.5s" repeatCount="indefinite" />
+  </rect>
+  <circle cx="48" cy="31.75" r="3" fill="#FDE68A">
+    <animate attributeName="cx" values="48;244;48" dur="6.5s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <text x="48" y="80" fill="#F8FAFC" font-family="Segoe UI, Inter, Roboto, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="0.3">
+    Ahmed Ibrahim Mossa
+  </text>
+
+  <text x="48" y="116" fill="#C6A75E" font-family="Segoe UI, Inter, Roboto, Arial, sans-serif" font-size="16.5" font-weight="600">
+    Full-Stack Web Developer  ·  Electronics &amp; Communications Engineer  ·  Team Lead
+  </text>
+
+  <text x="48" y="148" fill="#94A3B8" font-family="Segoe UI, Inter, Roboto, Arial, sans-serif" font-size="14">
+    End-to-end web engineering: clean UI, structured REST APIs, tested logic, and reliable delivery.
+  </text>
+
+  
+  <g transform="translate(855, 24)">
+    <rect x="0" y="0" width="298" height="148" rx="12" fill="#090F1A" fill-opacity="0.82" stroke="#22314A" stroke-width="1" />
+
+    
+    <text x="46" y="21" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6">UI / FRONTEND</text>
+    <text x="149" y="21" text-anchor="middle" fill="#FDE68A" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6">API &amp; LOGIC</text>
+    <text x="252" y="21" text-anchor="middle" fill="#6EE7B7" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.6">DATA &amp; QA</text>
+
+    
+    <rect x="16" y="32" width="60" height="76" rx="7" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" />
+    <rect x="22" y="38" width="48" height="8" rx="2" fill="#1E293B" />
+    <rect x="22" y="51" width="29" height="24" rx="3" fill="#132238" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+    <rect x="55" y="51" width="15" height="24" rx="3" fill="#C6A75E" fill-opacity="0.18" stroke="#C6A75E" stroke-opacity="0.55" stroke-width="1" />
+    <line x1="22" y1="83" x2="70" y2="83" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <line x1="22" y1="92" x2="54" y2="92" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5" />
+    <line x1="22" y1="100" x2="62" y2="100" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.5" />
+
+    
+    <line x1="76" y1="58" x2="133" y2="58" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.4" />
+    <polygon points="131,54.5 137,58 131,61.5" fill="#38BDF8" />
+
+    
+    <line x1="137" y1="82" x2="80" y2="82" stroke="#C6A75E" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="3 2.5" />
+    <polygon points="82,78.5 76,82 82,85.5" fill="#C6A75E" />
+
+    
+    <circle cx="76" cy="58" r="3.2" fill="#38BDF8">
+      <animate attributeName="cx" values="76;149;230;149;76" dur="6.5s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="58;58;64;82;58" dur="6.5s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <circle cx="149" cy="70" r="15" fill="#0F172A" stroke="#C6A75E" stroke-width="1.8" />
+    <circle cx="149" cy="70" r="8" fill="none" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.2" />
+    <circle cx="149" cy="70" r="3.5" fill="#C6A75E" />
+
+    
+    <line x1="164" y1="70" x2="225" y2="70" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.4" />
+    <polygon points="223,66.5 229,70 223,73.5" fill="#10B981" />
+
+    
+    <ellipse cx="252" cy="54" rx="22" ry="7" fill="#0F172A" stroke="#10B981" stroke-width="1.6" />
+    <path d="M230 54 V84 A22 7 0 0 0 274 84 V54" fill="#0F172A" stroke="#10B981" stroke-width="1.6" />
+    <path d="M230 69 A22 7 0 0 0 274 69" fill="none" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.1" />
+
+    
+    <rect x="16" y="117" width="266" height="20" rx="5" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+    <circle cx="28" cy="127" r="3" fill="#10B981">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <text x="38" y="130.5" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="9.5" font-weight="600">
+      REST APIs · Auth &amp; Payments · Jest/Supertest · CI/Deploy
+    </text>
+  </g>
+</svg>
